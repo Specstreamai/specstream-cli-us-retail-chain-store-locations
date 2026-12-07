@@ -1,0 +1,51 @@
+brand_label,sector_label,cat_label,city,state_name,region_label,hours_label,wikidata_id,source_url
+Krispy Krunchy Chicken,QSR and Fast Food,Fast food restaurants,Attalla,Alabama,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/al/attalla/107-gilbert-ferry-rd
+Scooter's Coffee,Restaurants and Cafes,Cafes,Attalla,Alabama,South,Standard Hours,Q117280308,https://code.metalocator.com/webapi/api/search/?Itemid=12991&limit=100000
+Sonic,QSR and Fast Food,Fast food restaurants,Attalla,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/attalla/311-third-street-nw/store-3802/
+Subway,QSR and Fast Food,Fast food restaurants,Attalla,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,QSR and Fast Food,Fast food restaurants,Attalla,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/attalla/519-cleveland-ave.html
+Waffle House,Restaurants and Cafes,Restaurants,Attalla,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/attalla-al-86/
+Waffle House,Restaurants and Cafes,Restaurants,Attalla,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/attalla-al-1475/
+Whataburger,QSR and Fast Food,Fast food restaurants,Attalla,Alabama,South,Open 24 Hours,Q376627,https://locations.whataburger.com/al/attalla/967-gilbert-ferry-rd.html
+Arby's,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Extended Hours,Q630866,https://www.arbys.com/locations/us/al/boaz/680-us-hwy-431/store-5131/
+Captain D's,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Extended Hours,Q5036616,https://locations.captainds.com/us/al/boaz/2263-u.s.-highway-431
+DQ Grill & Chill,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,,Q1141226,https://www.dairyqueen.com/en-us/locations/al/boaz/1905-us-highway-431/13446
+Domino's,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/boaz/102-n-mcclesky-street
+Hardee's,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Standard Hours,Q1585088,https://locations.hardees.com/al/boaz/1771-us-highway-431/
+Huddle House,Restaurants and Cafes,Restaurants,Boaz,Alabama,South,Extended Hours,Q5928324,https://www.huddlehouse.com/locations/al/boaz/1450-us-431
+Jack's,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/boaz/1941-us-431
+Krystal,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,,Q472195,https://www.krystal.com/locations/al/boaz/2115-highway-431/
+Scooter's Coffee,Restaurants and Cafes,Cafes,Boaz,Alabama,South,Standard Hours,Q117280308,https://code.metalocator.com/webapi/api/search/?Itemid=12991&limit=100000
+Sonic,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/boaz/1888-us-highway-431-north/store-4852/
+Subway,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/boaz/1040-us-highway-431.html
+Waffle House,Restaurants and Cafes,Restaurants,Boaz,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/boaz-al-850/
+Wendy's,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,Extended Hours,Q550258,https://locations.wendys.com/united-states/al/boaz/595-us-hwy-431
+Zaxby's,QSR and Fast Food,Fast food restaurants,Boaz,Alabama,South,,Q8067525,https://www.zaxbys.com/locations/al/boaz/2221-us-highway-431
+Subway,QSR and Fast Food,Fast food restaurants,Cedar Bluff,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Huddle House,Restaurants and Cafes,Restaurants,Centre,Alabama,South,Extended Hours,Q5928324,https://www.huddlehouse.com/locations/al/centre/1580-west-main-street
+Jack's,QSR and Fast Food,Fast food restaurants,Centre,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/centre/1205-clarence-e-chesnut-junior-bypass
+KFC,QSR and Fast Food,Fast food restaurants,Centre,Alabama,South,Extended Hours,Q524757,https://locations.kfc.com/al/centre/1925-west-main-street
+Pizza Hut,Restaurants and Cafes,Restaurants,Centre,Alabama,South,Extended Hours,Q191615,https://locations.pizzahut.com/al/centre/1558-w-main-st
+Sonic,QSR and Fast Food,Fast food restaurants,Centre,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/centre/1655-west-main/store-5055/
+Subway,QSR and Fast Food,Fast food restaurants,Centre,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,QSR and Fast Food,Fast food restaurants,Centre,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/centre/1545-chestnut-bypass.html
+Waffle House,Restaurants and Cafes,Restaurants,Centre,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/centre-al-1790/
+Wendy's,QSR and Fast Food,Fast food restaurants,Centre,Alabama,South,Extended Hours,Q550258,https://locations.wendys.com/united-states/al/centre/2060-w-main-st
+Jack's,QSR and Fast Food,Fast food restaurants,Collinsville,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/collinsville/5375-al-68
+Arby's,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Extended Hours,Q630866,https://www.arbys.com/locations/us/al/fort-payne/125-greenhill-blvd-nw/store-7065/
+Captain D's,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Extended Hours,Q5036616,https://locations.captainds.com/us/al/fort-payne/1104-glenn-blvd-sw
+DQ Grill & Chill,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,,Q1141226,https://www.dairyqueen.com/en-us/locations/al/fort-payne/1020-glenn-blvd-sw/11559
+Domino's,QSR and Fast Food,Fast food restaurants,Ft. Payne,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/ft.-payne/301-green-hill-blvd
+Dunkin',QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Standard Hours,Q847743,https://www.dunkindonuts.com/locations/us/al/fort-payne/901-glenn-boulevard-southwest/store-364210/
+Jack's,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/fort-payne/113-greenhill-blvd-nw
+Jack's,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/fort-payne/921-glenn-blvd-sw
+KFC,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Standard Hours,Q524757,https://locations.kfc.com/al/fort-payne/308-greenhill-boulevard-nw
+Pizza Hut,Restaurants and Cafes,Restaurants,Fort Payne,Alabama,South,Extended Hours,Q191615,https://locations.pizzahut.com/al/fort-payne/203-greenhill-blvd
+Scooter's Coffee,Restaurants and Cafes,Cafes,Fort Payne,Alabama,South,Extended Hours,Q117280308,https://code.metalocator.com/webapi/api/search/?Itemid=12991&limit=100000
+Sonic,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/fort-payne/511-gault-avenue-southeast/store-2023/
+Starbucks,Restaurants and Cafes,Cafes,Ft Payne,Alabama,South,Standard Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=&lng=-
+Subway,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/fort-payne/610-glenn-blvd-sw.html
+Wingstop,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,Extended Hours,Q8025339,https://www.wingstop.com/location/wingstop-18-fort-payne-al-35967/menu
+Zaxby's,QSR and Fast Food,Fast food restaurants,Fort Payne,Alabama,South,,Q8067525,https://www.zaxbys.com/locations/al/fort-payne/1050-glenn-blvd-sw
